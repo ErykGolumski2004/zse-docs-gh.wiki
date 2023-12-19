@@ -1,2 +1,2 @@
 Spis treści:
-[JavaDoc](a)
+1. [JavaDoc](a)
