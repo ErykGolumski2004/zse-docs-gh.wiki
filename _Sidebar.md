@@ -1,1 +1,2 @@
-[ww](www.google.pl)
+Spis treści:
+[JavaDoc](a)
